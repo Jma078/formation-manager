@@ -504,60 +504,48 @@
         <div id="satisfactionSection" class="card" style="padding:18px">
           <h2 style="color:var(--brand);margin-bottom:16px">⭐ Enquête de satisfaction</h2>
           <form id="satisfactionForm">
-            <!-- Question 1 : Attentes -->
+            <!-- Q1 : Objectifs clairs -->
             <div class="form-group">
-              <label>La formation a-t-elle répondu à vos attentes ? *</label>
-              <div id="starsAttentes" class="stars">
-                <span class="star" data-value="1" data-group="attentes">★</span>
-                <span class="star" data-value="2" data-group="attentes">★</span>
-                <span class="star" data-value="3" data-group="attentes">★</span>
-                <span class="star" data-value="4" data-group="attentes">★</span>
-                <span class="star" data-value="5" data-group="attentes">★</span>
+              <label>Q1 - Les objectifs de la formation étaient-ils clairs ? *</label>
+              <div id="starsQ1" class="stars">
+                <span class="star" data-value="1" data-group="q1">★</span>
+                <span class="star" data-value="2" data-group="q1">★</span>
+                <span class="star" data-value="3" data-group="q1">★</span>
+                <span class="star" data-value="4" data-group="q1">★</span>
+                <span class="star" data-value="5" data-group="q1">★</span>
               </div>
-              <input type="hidden" id="noteAttentes" required>
+              <input type="hidden" id="noteQ1" required>
             </div>
 
-            <!-- Question 2 : Objectifs -->
+            <!-- Q2 : Contenu adapté -->
             <div class="form-group">
-              <label>Les objectifs de la formation étaient-ils clairs et bien expliqués ? *</label>
-              <div id="starsObjectifs" class="stars">
-                <span class="star" data-value="1" data-group="objectifs">★</span>
-                <span class="star" data-value="2" data-group="objectifs">★</span>
-                <span class="star" data-value="3" data-group="objectifs">★</span>
-                <span class="star" data-value="4" data-group="objectifs">★</span>
-                <span class="star" data-value="5" data-group="objectifs">★</span>
+              <label>Q2 - Le contenu de la formation était-il adapté à vos besoins ? *</label>
+              <div id="starsQ2" class="stars">
+                <span class="star" data-value="1" data-group="q2">★</span>
+                <span class="star" data-value="2" data-group="q2">★</span>
+                <span class="star" data-value="3" data-group="q2">★</span>
+                <span class="star" data-value="4" data-group="q2">★</span>
+                <span class="star" data-value="5" data-group="q2">★</span>
               </div>
-              <input type="hidden" id="noteObjectifs" required>
+              <input type="hidden" id="noteQ2" required>
             </div>
 
-            <!-- Question 3 : Formateur -->
+            <!-- Q3 : Supports pédagogiques -->
             <div class="form-group">
-              <label>Le formateur a-t-il su rendre la session claire, dynamique et adaptée à votre niveau ? *</label>
-              <div id="starsFormateur" class="stars">
-                <span class="star" data-value="1" data-group="formateur">★</span>
-                <span class="star" data-value="2" data-group="formateur">★</span>
-                <span class="star" data-value="3" data-group="formateur">★</span>
-                <span class="star" data-value="4" data-group="formateur">★</span>
-                <span class="star" data-value="5" data-group="formateur">★</span>
+              <label>Q3 - Les supports pédagogiques étaient-ils clairs et utiles ?</label>
+              <div id="starsQ3" class="stars">
+                <span class="star" data-value="1" data-group="q3">★</span>
+                <span class="star" data-value="2" data-group="q3">★</span>
+                <span class="star" data-value="3" data-group="q3">★</span>
+                <span class="star" data-value="4" data-group="q3">★</span>
+                <span class="star" data-value="5" data-group="q3">★</span>
               </div>
-              <input type="hidden" id="noteFormateur" required>
+              <input type="hidden" id="noteQ3">
             </div>
 
-            <!-- Question 4 : Utilisation logiciel -->
+            <!-- Q4 : Durée -->
             <div class="form-group">
-              <label>Vous sentez-vous à l'aise pour utiliser le logiciel dans vos tâches quotidiennes ? *</label>
-              <div class="radio-group">
-                <div class="radio-item"><input type="radio" name="utilisation" value="Pas du tout" id="util1"><label for="util1">Pas du tout</label></div>
-                <div class="radio-item"><input type="radio" name="utilisation" value="Un peu" id="util2"><label for="util2">Un peu</label></div>
-                <div class="radio-item"><input type="radio" name="utilisation" value="Moyennement" id="util3"><label for="util3">Moyennement</label></div>
-                <div class="radio-item"><input type="radio" name="utilisation" value="Assez" id="util4"><label for="util4">Assez</label></div>
-                <div class="radio-item"><input type="radio" name="utilisation" value="Tout à fait" id="util5"><label for="util5">Tout à fait</label></div>
-              </div>
-            </div>
-
-            <!-- Question 5 : Durée -->
-            <div class="form-group">
-              <label>Concernant la durée de la formation : *</label>
+              <label>Q4 - Durée de la formation : *</label>
               <div class="radio-group">
                 <div class="radio-item"><input type="radio" name="duree" value="Trop courte" id="duree1"><label for="duree1">Trop courte</label></div>
                 <div class="radio-item"><input type="radio" name="duree" value="Adaptée" id="duree2"><label for="duree2">Adaptée</label></div>
@@ -565,18 +553,86 @@
               </div>
             </div>
 
-            <!-- Question 6 : Suggestions -->
+            <!-- Q5 : Rythme -->
             <div class="form-group">
-              <label>Quelles sont vos suggestions pour améliorer cette formation ?</label>
-              <textarea id="suggestions" rows="3" placeholder="Vos suggestions..." maxlength="100"></textarea>
-              <small id="charCountSuggestions">0/100 caractères</small>
+              <label>Q5 - Le rythme de la formation ? *</label>
+              <div class="radio-group">
+                <div class="radio-item"><input type="radio" name="rythme" value="Trop lent" id="rythme1"><label for="rythme1">Trop lent</label></div>
+                <div class="radio-item"><input type="radio" name="rythme" value="Parfait" id="rythme2"><label for="rythme2">Parfait</label></div>
+                <div class="radio-item"><input type="radio" name="rythme" value="Trop rapide" id="rythme3"><label for="rythme3">Trop rapide</label></div>
+              </div>
             </div>
 
-            <!-- Question 7 : Commentaire final -->
+            <!-- Q6 : Formateur pédagogie -->
             <div class="form-group">
-              <label>Un dernier commentaire ?</label>
-              <textarea id="commentaireFinal" rows="3" placeholder="Votre commentaire..." maxlength="100"></textarea>
-              <small id="charCountCommentaire">0/100 caractères</small>
+              <label>Q6 - Le formateur était-il clair et pédagogue ? *</label>
+              <div id="starsQ6" class="stars">
+                <span class="star" data-value="1" data-group="q6">★</span>
+                <span class="star" data-value="2" data-group="q6">★</span>
+                <span class="star" data-value="3" data-group="q6">★</span>
+                <span class="star" data-value="4" data-group="q6">★</span>
+                <span class="star" data-value="5" data-group="q6">★</span>
+              </div>
+              <input type="hidden" id="noteQ6" required>
+            </div>
+
+            <!-- Q7 : Formateur réponses -->
+            <div class="form-group">
+              <label>Q7 - Le formateur a-t-il su répondre à vos questions ? *</label>
+              <div id="starsQ7" class="stars">
+                <span class="star" data-value="1" data-group="q7">★</span>
+                <span class="star" data-value="2" data-group="q7">★</span>
+                <span class="star" data-value="3" data-group="q7">★</span>
+                <span class="star" data-value="4" data-group="q7">★</span>
+                <span class="star" data-value="5" data-group="q7">★</span>
+              </div>
+              <input type="hidden" id="noteQ7" required>
+            </div>
+
+            <!-- Q8 : Application des connaissances -->
+            <div class="form-group">
+              <label>Q8 - Pensez-vous pouvoir appliquer immédiatement les connaissances acquises ? *</label>
+              <div class="radio-group">
+                <div class="radio-item"><input type="radio" name="application" value="Pas du tout" id="app1"><label for="app1">Pas du tout</label></div>
+                <div class="radio-item"><input type="radio" name="application" value="Un peu" id="app2"><label for="app2">Un peu</label></div>
+                <div class="radio-item"><input type="radio" name="application" value="Moyennement" id="app3"><label for="app3">Moyennement</label></div>
+                <div class="radio-item"><input type="radio" name="application" value="Assez" id="app4"><label for="app4">Assez</label></div>
+                <div class="radio-item"><input type="radio" name="application" value="Tout à fait" id="app5"><label for="app5">Tout à fait</label></div>
+              </div>
+            </div>
+
+            <!-- Q9 : Note globale -->
+            <div class="form-group">
+              <label>Q9 - Comment évaluez-vous globalement la formation ? *</label>
+              <div id="starsQ9" class="stars">
+                <span class="star" data-value="1" data-group="q9">★</span>
+                <span class="star" data-value="2" data-group="q9">★</span>
+                <span class="star" data-value="3" data-group="q9">★</span>
+                <span class="star" data-value="4" data-group="q9">★</span>
+                <span class="star" data-value="5" data-group="q9">★</span>
+              </div>
+              <input type="hidden" id="noteQ9" required>
+            </div>
+
+            <!-- Q10 : Points forts -->
+            <div class="form-group">
+              <label>Q10 - Quels sont les points forts de cette formation ?</label>
+              <textarea id="pointsForts" rows="3" placeholder="Points forts..." maxlength="500"></textarea>
+              <small id="charCountQ10">0/500 caractères</small>
+            </div>
+
+            <!-- Q11 : Points à améliorer -->
+            <div class="form-group">
+              <label>Q11 - Quels aspects pourraient être améliorés ?</label>
+              <textarea id="pointsAmeliorer" rows="3" placeholder="Points à améliorer..." maxlength="500"></textarea>
+              <small id="charCountQ11">0/500 caractères</small>
+            </div>
+
+            <!-- Q12 : Suggestions -->
+            <div class="form-group">
+              <label>Q12 - Suggestions</label>
+              <textarea id="suggestions" rows="3" placeholder="Vos suggestions..." maxlength="500"></textarea>
+              <small id="charCountQ12">0/500 caractères</small>
             </div>
 
             <button type="submit" class="btn">📤 Envoyer mon évaluation</button>
@@ -587,8 +643,8 @@
 
     <!-- Version -->
     <div class="version-info">
-      <div class="version-number">Formation Manager v4.4.8</div>
-      <div class="version-date">Mis à jour le 2 décembre 2025</div>
+      <div class="version-number">Formation Manager v4.5.0</div>
+      <div class="version-date">Mis à jour le 24 février 2026</div>
       <div class="copyright">
         © 2025 WeNégoce - Solution de gestion des formations et évaluations<br>
         Développé avec ❤️ pour simplifier le suivi des formations
@@ -1627,9 +1683,9 @@
 
   // ===== Satisfaction =====
   function initStarRatings() {
-    // Gérer les 3 groupes d'étoiles séparément
-    const starGroups = ['attentes', 'objectifs', 'formateur'];
-    
+    // Groupes d'étoiles : Q1, Q2, Q3, Q6, Q7, Q9
+    const starGroups = ['q1', 'q2', 'q3', 'q6', 'q7', 'q9'];
+
     starGroups.forEach(groupName => {
       const container = document.getElementById('stars' + groupName.charAt(0).toUpperCase() + groupName.slice(1));
       const noteInput = document.getElementById('note' + groupName.charAt(0).toUpperCase() + groupName.slice(1));
@@ -1670,102 +1726,95 @@
   }
 
   function initCharCounters() {
-    const suggestions = document.getElementById('suggestions');
-    const commentaireFinal = document.getElementById('commentaireFinal');
-    
-    if(suggestions) {
-      suggestions.addEventListener('input', function() {
-        document.getElementById('charCountSuggestions').textContent = 
-          this.value.length + '/100 caractères';
-      });
-    }
-    
-    if(commentaireFinal) {
-      commentaireFinal.addEventListener('input', function() {
-        document.getElementById('charCountCommentaire').textContent = 
-          this.value.length + '/100 caractères';
-      });
-    }
+    const counters = [
+      { inputId: 'pointsForts',    countId: 'charCountQ10', max: 500 },
+      { inputId: 'pointsAmeliorer', countId: 'charCountQ11', max: 500 },
+      { inputId: 'suggestions',    countId: 'charCountQ12', max: 500 }
+    ];
+
+    counters.forEach(({ inputId, countId, max }) => {
+      const el = document.getElementById(inputId);
+      if (el) {
+        el.addEventListener('input', function() {
+          document.getElementById(countId).textContent = this.value.length + '/' + max + ' caractères';
+        });
+      }
+    });
   }
 
   async function handleSatisfactionSubmit() {
-    // Récupérer toutes les valeurs du formulaire
-    const noteAttentes = document.getElementById('noteAttentes').value;
-    const noteObjectifs = document.getElementById('noteObjectifs').value;
-    const noteFormateur = document.getElementById('noteFormateur').value;
-    const utilisation = document.querySelector('input[name="utilisation"]:checked');
-    const duree = document.querySelector('input[name="duree"]:checked');
-    const suggestions = document.getElementById('suggestions').value.trim();
-    const commentaireFinal = document.getElementById('commentaireFinal').value.trim();
-    
-    // Validations
-    if(!noteAttentes) {
-      alert('⚠️ Veuillez évaluer si la formation a répondu à vos attentes.');
-      return;
-    }
-    
-    if(!noteObjectifs) {
-      alert('⚠️ Veuillez évaluer si les objectifs étaient clairs.');
-      return;
-    }
-    
-    if(!noteFormateur) {
-      alert('⚠️ Veuillez évaluer la qualité du formateur.');
-      return;
-    }
-    
-    if(!utilisation) {
-      alert('⚠️ Veuillez indiquer votre niveau d\'aisance avec le logiciel.');
-      return;
-    }
-    
-    if(!duree) {
-      alert('⚠️ Veuillez indiquer votre avis sur la durée de la formation.');
-      return;
-    }
-    
+    // Récupérer les notes étoiles
+    const noteQ1 = document.getElementById('noteQ1').value;
+    const noteQ2 = document.getElementById('noteQ2').value;
+    const noteQ3 = document.getElementById('noteQ3').value;
+    const noteQ6 = document.getElementById('noteQ6').value;
+    const noteQ7 = document.getElementById('noteQ7').value;
+    const noteQ9 = document.getElementById('noteQ9').value;
+
+    // Récupérer les choix radio
+    const q4Duree      = document.querySelector('input[name="duree"]:checked');
+    const q5Rythme     = document.querySelector('input[name="rythme"]:checked');
+    const q8Application = document.querySelector('input[name="application"]:checked');
+
+    // Récupérer les textareas
+    const q10PointsForts   = document.getElementById('pointsForts').value.trim();
+    const q11Ameliorations = document.getElementById('pointsAmeliorer').value.trim();
+    const q12Suggestions   = document.getElementById('suggestions').value.trim();
+
+    // Validations des champs obligatoires
+    if (!noteQ1)        { alert('⚠️ Veuillez évaluer les objectifs de la formation (Q1).'); return; }
+    if (!noteQ2)        { alert('⚠️ Veuillez évaluer l\'adéquation du contenu (Q2).'); return; }
+    if (!q4Duree)       { alert('⚠️ Veuillez indiquer votre avis sur la durée (Q4).'); return; }
+    if (!q5Rythme)      { alert('⚠️ Veuillez indiquer votre avis sur le rythme (Q5).'); return; }
+    if (!noteQ6)        { alert('⚠️ Veuillez évaluer la pédagogie du formateur (Q6).'); return; }
+    if (!noteQ7)        { alert('⚠️ Veuillez évaluer les réponses du formateur (Q7).'); return; }
+    if (!q8Application) { alert('⚠️ Veuillez indiquer si vous pouvez appliquer les connaissances (Q8).'); return; }
+    if (!noteQ9)        { alert('⚠️ Veuillez donner votre note globale de la formation (Q9).'); return; }
+
     const params = new URLSearchParams(window.location.search);
     const fid = params.get('fid');
     const sid = params.get('sid');
-    
-    // Convertir "utilisation" en nombre (1-5)
-    // "Pas du tout" = 1, "Un peu" = 2, "Moyennement" = 3, "Assez" = 4, "Tout à fait" = 5
-    const utilisationMap = {
-      "Pas du tout": 1,
-      "Un peu": 2,
-      "Moyennement": 3,
-      "Assez": 4,
-      "Tout à fait": 5
-    };
-    const q4Value = utilisationMap[utilisation.value] || 3;
-    
-    // Convertir "duree" en nombre (1-3)
-    // "Trop courte" = 1, "Adaptée" = 2, "Trop longue" = 3
-    const dureeMap = {
-      "Trop courte": 1,
-      "Adaptée": 2,
-      "Trop longue": 3
-    };
-    const q5Value = dureeMap[duree.value] || 2;
-    
-    // Récupérer le nom du stagiaire (stocké globalement lors du chargement)
+
+    // Q4 : Adaptée = 5 points, toute autre réponse = 0
+    const q4Score = q4Duree.value === 'Adaptée' ? 5 : 0;
+
+    // Q5 : Parfait = 5 points, toute autre réponse = 0
+    const q5Score = q5Rythme.value === 'Parfait' ? 5 : 0;
+
+    // Q8 : Pas du tout=1, Un peu=2, Moyennement=3, Assez=4, Tout à fait=5
+    const q8Map = { 'Pas du tout': 1, 'Un peu': 2, 'Moyennement': 3, 'Assez': 4, 'Tout à fait': 5 };
+    const q8Score = q8Map[q8Application.value] || 1;
+
+    // NoteGlobale = (Q1 + 3*Q2 + Q4score + Q5score + 2*Q6 + Q7 + 3*Q8 + 5*Q9) / 85 * 5
+    const noteGlobale = Math.round(
+      (parseInt(noteQ1) + 3 * parseInt(noteQ2) + q4Score + q5Score +
+       2 * parseInt(noteQ6) + parseInt(noteQ7) + 3 * q8Score + 5 * parseInt(noteQ9))
+      / 85 * 5 * 10
+    ) / 10;
+
     const nomStagiaire = window.currentStagiaireNom || "Stagiaire";
-    
+
     const payload = {
       FormationID: fid,
       StagiaireID: sid,
       NomStagiaire: nomStagiaire,
-      Q1: parseInt(noteAttentes),
-      Q2: parseInt(noteObjectifs),
-      Q3: parseInt(noteFormateur),
-      Q4: q4Value,
-      Q5: q5Value,
-      Suggestions: suggestions,
-      CommentairesStagiaire: commentaireFinal
+      Q1: parseInt(noteQ1),
+      Q2: parseInt(noteQ2),
+      Q3: noteQ3 ? parseInt(noteQ3) : null,
+      Q4: q4Duree.value,
+      Q5: q5Rythme.value,
+      Q6: parseInt(noteQ6),
+      Q7: parseInt(noteQ7),
+      Q8: q8Application.value,
+      Q9: parseInt(noteQ9),
+      Q10: q10PointsForts,
+      Q11: q11Ameliorations,
+      Q12: q12Suggestions,
+      NoteGlobale: noteGlobale
     };
-    
+
     logger.debug('Payload satisfaction:', payload);
-    
+
     showLoading();
     try {
       const res = await fetch(WEBHOOK_AZURE_SATISFACTION, {
@@ -1773,15 +1822,13 @@
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
       });
-      
-      if(!res.ok) {
+
+      if (!res.ok) {
         const errorText = await res.text();
         throw new Error('Erreur lors de l\'envoi: ' + errorText);
       }
-      
-      // Calculer la moyenne des notes pour l'affichage
-      const noteMoyenne = Math.round((parseInt(noteAttentes) + parseInt(noteObjectifs) + parseInt(noteFormateur)) / 3);
-      displayThankYouMessage(noteMoyenne, 'Merci pour votre retour !');
+
+      displayThankYouMessage(noteGlobale, 'Merci pour votre retour !');
     } catch(err) {
       logger.error(err);
       alert('❌ Erreur lors de l\'envoi: ' + err.message);
@@ -1791,7 +1838,7 @@
   }
 
   function displayThankYouMessage(note, message) {
-    const emoji = note >= 4 ? '🎉' : note >= 3 ? '😊' : '💭';
+    const emoji = note >= 4 ? '🎉' : note >= 2.5 ? '😊' : '💭';
     
     // Afficher le message de remerciement après l'attestation
     const thankYouHTML = `
